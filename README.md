@@ -7,7 +7,7 @@
 
 **Query the future. Key the past. Value the unknown.**
 
-[Website](https://stellartraveler.xyz) · [X / Twitter](https://x.com/ST5162) · [Contact](mailto:stellartraveler@stellarlo omai.org)
+[Website](https://stellartraveler.xyz) · [X / Twitter](https://x.com/ST5162) · [Contact](mailto:stellartraveler@stellarloomai.org)
 
 </div>
 
