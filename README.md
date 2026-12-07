@@ -1,7 +1,8 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:17234D,50:647FE8,100:A8BAFF&height=230&section=header&text=Stellar%20Traveler&fontSize=52&fontColor=FFFFFF&animation=fadeIn&desc=Beyond%20the%20Scaling%20Law&descAlignY=65&descSize=18"/>
+
+<img width="100%" src="./Helsinki-2.0/assets/flight-deck.svg" alt="Stellar Traveler Flight Deck"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3500&pause=1000&color=647FE8&center=true&vCenter=true&width=650&lines=A+Dreamer.+An+Explorer.+A+Pioneer.;Can+LLMs+remember+in+the+right+way%3F;Exploring+intelligence+beyond+scale.;AI+is+for+the+people."/>
 
